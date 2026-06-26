@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calendrier Cosmique</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dark-mode">
+
+    <button id="modeMobile" class="bouton-mode bouton-gauche">
+        📱
+    </button>
+
+    <button id="modeTheme" class="bouton-mode bouton-droite">
+        ☀️
+    </button>
+
+    <h1>Calendrier Cosmique</h1>
+
+    <div class="selecteurs">
+
+    <div class="ligne-date">
+
+        <button id="precedent">
+            &lt;
+        </button>
+
+        <select id="jour"></select>
+
+        <select id="mois"></select>
+
+        <select id="annee"></select>
+
+        <button id="suivant">
+            &gt;
+        </button>
+
+    </div>
+
+    <div class="ligne-actions">
+
+        <button id="aujourdhui">
+            Aujourd'hui
+        </button>
+
+        <button id="traduire">
+            Traduire
+        </button>
+
+    </div>
+
+</div>
+
+    <div id="resultat">
+
+    </div>
+
+    <script type="module" src="script.js"></script>
+
+</body>
+</html>
